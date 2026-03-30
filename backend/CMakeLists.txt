@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(CachePulse_4)
+set(CMAKE_CXX_STANDARD 17)
+find_package(SQLite3 REQUIRED)
+add_executable(CachePulse_4 main.cpp)
+include_directories(${SQLite3_INCLUDE_DIRS})
+target_link_libraries(CachePulse_4 ${SQLite3_LIBRARIES})
